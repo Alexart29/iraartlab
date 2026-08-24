@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Все проекты | Ira AI Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-light" id="cursorLight"></div>
+
+  <header class="header simple-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">Ira AI Portfolio</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html#author">Автор</a></li>
+        <li><a href="index.html#story">История</a></li>
+        <li><a href="index.html#projects">Проекты</a></li>
+        <li><a href="index.html#ai">ИИ</a></li>
+        <li><a href="index.html#skills">Навыки</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Открыть меню">☰</button>
+    </nav>
+  </header>
+
+  <main class="projects-page-main">
+    <section class="projects-hero reveal">
+      <a href="index.html#projects" class="btn secondary back-link">← Вернуться на главную</a>
+
+      <p class="label">Полная коллекция</p>
+      <h1>Все мои проекты</h1>
+      <p>
+        Здесь собраны игры, презентации, истории, сайты и другие работы,
+        которые я создавала с помощью ИИ, кода и своих идей.
+      </p>
+    </section>
+
+    <section class="all-projects reveal">
+      <div class="project-grid" id="allProjects"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Ira AI Portfolio. Проекты созданы с помощью искусственного интеллекта.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
